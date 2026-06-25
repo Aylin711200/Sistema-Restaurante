@@ -1,0 +1,6 @@
+
+body{font-family:Arial;background:#f4ece6;padding:40px}
+.contenedor{background:white;padding:35px;border-radius:20px;max-width:420px;margin:auto;text-align:center;box-shadow:0 5px 20px #aaa}
+h1,h2{color:#7b2634}
+input,button{width:100%;padding:12px;margin:8px;border-radius:10px}
+button{background:#7b2634;color:white;border:0}
